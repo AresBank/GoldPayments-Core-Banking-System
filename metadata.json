@@ -1,0 +1,5 @@
+{
+  "name": "GoldPayments Core Banking System",
+  "description": "A production-grade digital banking interface simulating a robust and secure core banking system. It features a dark & gold minimalist aesthetic, onboarding, essential banking operations like intelligent SPEI transfers, a loan center, virtual cards, and user-centric security settings.",
+  "requestFramePermissions": []
+}
